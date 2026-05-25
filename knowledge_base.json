@@ -1,0 +1,28 @@
+{
+  "symptoms": [
+    "Fever",
+    "Headache",
+    "Cough",
+    "Chest Pain",
+    "Sneezing",
+    "Runny Nose",
+    "Fatigue",
+    "Sore Throat",
+    "Vomiting",
+    "Diarrhea"
+  ],
+
+  "diseases": [
+    "Malaria",
+    "Pneumonia",
+    "Flu",
+    "Food Poisoning"
+  ],
+"rules": {
+    "Malaria": ["Fever", "Headache", "Fatigue"],
+    "Pneumonia": ["Cough", "Chest Pain", "Fatigue"],
+    "Flu": ["Sneezing", "Runny Nose", "Sore Throat"],
+    "Food Poisoning": ["Vomiting", "Diarrhea", "Fatigue"],
+    "Typhoid": ["Fever", "Headache", "Vomiting"]
+  }
+}
